@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "omar"
+version = "0.1.0"
+dependencies = ["requests"]
+
+[project.scripts]
+omar = "omar.cli:main"
